@@ -1,0 +1,204 @@
+{
+  "n_train": 7872,
+  "n_test": 1969,
+  "split": "time-based: oldest 80% train, newest 20% test",
+  "results": [
+    {
+      "model": "majority class ('explanation')",
+      "accuracy": 0.9091,
+      "macro_f1": 0.3175,
+      "per_class_f1": {
+        "explanation": 0.9524,
+        "non_monetary_relief": 0.0,
+        "monetary_relief": 0.0
+      },
+      "per_class_support": {
+        "explanation": 1790,
+        "non_monetary_relief": 130,
+        "monetary_relief": 49
+      },
+      "confusion_matrix": [
+        [
+          1790,
+          0,
+          0
+        ],
+        [
+          130,
+          0,
+          0
+        ],
+        [
+          49,
+          0,
+          0
+        ]
+      ],
+      "relief_precision": 0.0,
+      "relief_recall": 0.0,
+      "relief_f1": 0.0,
+      "relief_cases_in_test": 179,
+      "flagged_for_relief": 0
+    },
+    {
+      "model": "baseline: TF-IDF + fields -> logistic regression",
+      "accuracy": 0.8766,
+      "macro_f1": 0.5083,
+      "per_class_f1": {
+        "explanation": 0.9339,
+        "non_monetary_relief": 0.4138,
+        "monetary_relief": 0.1772
+      },
+      "per_class_support": {
+        "explanation": 1790,
+        "non_monetary_relief": 130,
+        "monetary_relief": 49
+      },
+      "confusion_matrix": [
+        [
+          1653,
+          115,
+          22
+        ],
+        [
+          63,
+          66,
+          1
+        ],
+        [
+          34,
+          8,
+          7
+        ]
+      ],
+      "kind": "tfidf",
+      "C": 10.0,
+      "validation_macro_f1": 0.5426,
+      "relief_precision": 0.3744,
+      "relief_recall": 0.4581,
+      "relief_f1": 0.4121,
+      "relief_cases_in_test": 179,
+      "flagged_for_relief": 219
+    },
+    {
+      "model": "embedding: MiniLM + fields -> logistic regression",
+      "accuracy": 0.7811,
+      "macro_f1": 0.4644,
+      "per_class_f1": {
+        "explanation": 0.8769,
+        "non_monetary_relief": 0.3587,
+        "monetary_relief": 0.1576
+      },
+      "per_class_support": {
+        "explanation": 1790,
+        "non_monetary_relief": 130,
+        "monetary_relief": 49
+      },
+      "confusion_matrix": [
+        [
+          1442,
+          222,
+          126
+        ],
+        [
+          38,
+          80,
+          12
+        ],
+        [
+          19,
+          14,
+          16
+        ]
+      ],
+      "kind": "embedding",
+      "C": 100.0,
+      "validation_macro_f1": 0.4964,
+      "relief_precision": 0.2596,
+      "relief_recall": 0.6816,
+      "relief_f1": 0.376,
+      "relief_cases_in_test": 179,
+      "flagged_for_relief": 470
+    },
+    {
+      "model": "ablation: TF-IDF text only",
+      "accuracy": 0.8659,
+      "macro_f1": 0.472,
+      "per_class_f1": {
+        "explanation": 0.9282,
+        "non_monetary_relief": 0.3322,
+        "monetary_relief": 0.1556
+      },
+      "per_class_support": {
+        "explanation": 1790,
+        "non_monetary_relief": 130,
+        "monetary_relief": 49
+      },
+      "confusion_matrix": [
+        [
+          1649,
+          110,
+          31
+        ],
+        [
+          78,
+          49,
+          3
+        ],
+        [
+          36,
+          6,
+          7
+        ]
+      ],
+      "kind": "text_only",
+      "C": 1.0,
+      "validation_macro_f1": 0.4779,
+      "relief_precision": 0.3155,
+      "relief_recall": 0.3631,
+      "relief_f1": 0.3377,
+      "relief_cases_in_test": 179,
+      "flagged_for_relief": 206
+    },
+    {
+      "model": "ablation: structured fields only",
+      "accuracy": 0.6912,
+      "macro_f1": 0.4416,
+      "per_class_f1": {
+        "explanation": 0.8133,
+        "non_monetary_relief": 0.3932,
+        "monetary_relief": 0.1182
+      },
+      "per_class_support": {
+        "explanation": 1790,
+        "non_monetary_relief": 130,
+        "monetary_relief": 49
+      },
+      "confusion_matrix": [
+        [
+          1244,
+          236,
+          310
+        ],
+        [
+          14,
+          93,
+          23
+        ],
+        [
+          11,
+          14,
+          24
+        ]
+      ],
+      "kind": "fields_only",
+      "C": 0.1,
+      "validation_macro_f1": 0.4702,
+      "relief_precision": 0.22,
+      "relief_recall": 0.8603,
+      "relief_f1": 0.3504,
+      "relief_cases_in_test": 179,
+      "flagged_for_relief": 700
+    }
+  ]
+}

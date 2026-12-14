@@ -1,0 +1,14 @@
+pandas>=2.0
+pyarrow>=14
+duckdb>=1.0
+scikit-learn>=1.4
+sentence-transformers>=2.7
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+python-multipart>=0.0.9
+python-dotenv>=1.0
+# only needed for the optional Snowflake path
+snowflake-connector-python>=3.6
+# only needed to build the business summary deck
+python-pptx>=0.6

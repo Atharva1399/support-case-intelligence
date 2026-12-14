@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+models/
+*.part
+data/*.parquet
+data/*.npy
+!data/labels/
+.secrets/

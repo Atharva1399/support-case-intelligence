@@ -1,0 +1,2 @@
+total_cases,timely_rate,avg_days_to_route,repeat_cases_flagged,est_hours_saved,dup_precision,dup_recall,disposition_model,disposition_accuracy,disposition_macro_f1
+9918,0.9786,2.6,134.0,42.0,0.941,0.757,baseline: TF-IDF + fields -> logistic regression,0.8766,0.5083

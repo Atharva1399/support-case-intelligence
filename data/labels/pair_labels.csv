@@ -1,0 +1,198 @@
+pair_id,label,labeller,reason
+1,not_duplicate,claude-llm,Same Right-to-Redeem/UCC 9-611 template but different states (NJ vs NC) and no shared personal details.
+2,not_duplicate,claude-llm,Different states (FL vs TX) and different issues: fees/payment history vs inflated $18k->$20k collection balance.
+3,not_duplicate,claude-llm,Different states (TX vs CA) and different facts: $27k used car with $36k financed vs 17.38% APR documentation and $390 insurance charge.
+4,not_duplicate,claude-llm,"Different states (CO vs GA); A is a 1-year $33k loan misapplication, B is a COVID modification follow-up on a years-old loan."
+5,not_duplicate,claude-llm,Same Right-to-Redeem template but different states (NJ vs MI) with no personal specifics.
+6,not_duplicate,claude-llm,"Verbatim 'formal follow-up... demanding deletion' form letter from different states (GA vs VA), no personal details."
+7,not_duplicate,claude-llm,"Different states (VA vs PA); A seeks post-sale accounting, B disputes $1,900 sale price, ancillary refunds and notices sent to old NY address."
+8,not_duplicate,claude-llm,"Different states (CA vs CO); both unauthorized dealer hard inquiries but different events (cosigner, $1,500 deposit only in B)."
+9,not_duplicate,claude-llm,Different states (SC vs FL) and different situations: lender shutdown/no notices vs repossession after confirmed payment.
+10,not_duplicate,claude-llm,Near-identical 15 USC 1666b form letter but different states (TN vs PA) with no personal details.
+11,not_duplicate,claude-llm,"Verbatim deletion-demand form letter from different states (GA vs PA), no personal specifics."
+12,not_duplicate,claude-llm,"Different states (NJ vs CA); A is conflicting charge-off/repo reporting, B is about a 1099 not received."
+13,unsure,claude-llm,"Same CA state and same FCRA verification template (Chrysler Capital vs Santander naming, same parent) with no personal details to compare."
+14,not_duplicate,claude-llm,Different states (NY vs VA) and different facts: undisclosed affiliation/daily interest and refinance vs mechanical failure with steering issues.
+15,unsure,claude-llm,"Same state NY and both Ford FCRA no-verification disputes, but generic templates with no personal details to compare."
+16,not_duplicate,claude-llm,Same six-item UCC disposition request template but different states (FL vs DE).
+17,not_duplicate,claude-llm,"Authorized-representative FCRA templates from different states (CA vs NY), no personal details."
+18,not_duplicate,claude-llm,Different states (WA vs CO) and different situations: CarHop deficiency dispute vs trade-in/transmission defects and settlement offers.
+19,not_duplicate,claude-llm,Different states (GA vs NC) and amounts: $24k past due with $5k insurance payout vs $540 balance after stolen vehicle.
+20,duplicate,claude-llm,"Same state FL, same day, near-identical long narrative about Ford repo with wife's medical supplies and bank fraud."
+21,not_duplicate,claude-llm,Different states (WA vs CO); both Santander title-after-payoff issues but different individual details.
+22,duplicate,claude-llm,"Same state MD, same day, same Chase Auto redeemed repossession with data breach mention; dispute and goodwill versions of same issue."
+23,unsure,claude-llm,"Same state CA, both authorized-representative Bridgecrest FCRA templates (likely credit-repair firm) with no personal details."
+24,not_duplicate,claude-llm,Different states (IL vs GA) and different issues: wrongful repo with partial payments vs paid-in-full repo status coding.
+25,not_duplicate,claude-llm,Same state FL but different issues: missing contract/daily interest vs $95k negative-equity loan and arbitration; no shared specifics.
+26,not_duplicate,claude-llm,"Different states (AL vs NJ) and facts: $2,500 service contract refund vs $440x66 loan repo sold for $5,500."
+27,unsure,claude-llm,Same state CA and GM Financial verification templates (one authorized-rep version) with no personal details to compare.
+28,not_duplicate,claude-llm,Verbatim deletion-demand form letter from different states (VA vs OH).
+29,not_duplicate,claude-llm,Different states (NY vs OH) and issues: payment lockout and wrongful repo vs principal-only payment handling.
+30,not_duplicate,claude-llm,"Different states (AZ vs CA); different loans (27% APR 8 years vs $20k at 29.75%, military)."
+31,not_duplicate,claude-llm,"Different states (NC vs TX); A has two accounts opened while incarcerated, B is generic identity-theft letter."
+32,not_duplicate,claude-llm,Different states (IL vs CA) and issues: post-repo late reporting vs late payments and fees on billing.
+33,not_duplicate,claude-llm,Same Right-to-Redeem template but different states (MI vs NC).
+34,not_duplicate,claude-llm,Different states (CA vs AZ) and facts: stolen car/voluntary repo vs belongings disposed at IAA auction.
+35,not_duplicate,claude-llm,Different states (VA vs CA); both Bridgecrest post-sale accounting requests but different event details.
+36,not_duplicate,claude-llm,Different states (NC vs CA) and issues: rate hike from 5.99% to 14.79% over lien recording vs lien release after payoff and name change.
+37,not_duplicate,claude-llm,Different states (OH vs MO); dealer payoff check for trade-in vs consumer's lost cashier's check after repo.
+38,not_duplicate,claude-llm,Different states (TX vs IL) and issues: $510 NTTA toll fee vs late payment from website malfunction.
+39,not_duplicate,claude-llm,Different states (CO vs NC) and loans: $33k balance misapplication vs $17k car voluntarily surrendered.
+40,not_duplicate,claude-llm,"Same state CA but different transactions: purchase under corporation with $2,000 add-ons vs lease with CarDoc/Clear Shield/Wheel Locks."
+41,not_duplicate,claude-llm,Different states (KY vs WI) and facts: repo after revised RISC vs deer collision and $30k car sold for $12k.
+42,not_duplicate,claude-llm,Different states (TX vs PA); repo during pending dispute vs attempted repo with aggressive agent who released the car.
+43,not_duplicate,claude-llm,"FCRA verification templates from different states (CA vs TN), no personal details."
+44,not_duplicate,claude-llm,Different states (GA vs TX); late payments with returned mail vs fraudulent identity-theft account.
+45,duplicate,claude-llm,"Same state GA, same day, verbatim identical Arivo repossession dispute filed under two issue categories."
+46,not_duplicate,claude-llm,Different states (FL vs DC); generic no-response dispute vs returned vehicle reported as open and delinquent.
+47,not_duplicate,claude-llm,Same Right-to-Redeem template on same day but different states (PA vs MI).
+48,not_duplicate,claude-llm,"Different states (CA vs NV); cosigner blocked by bankruptcy vs refused $5,200 cure and agent theft."
+49,not_duplicate,claude-llm,Different states (LA vs GA); generic repo dispute letter vs repo after dealer bankruptcy.
+50,unsure,claude-llm,"Same state NY, same authorized-rep Honda FCRA template 8 days apart; no personal details to tell if same consumer."
+51,not_duplicate,claude-llm,Different states (GA vs IL) and different issues: contradictory bureau histories vs retroactively worsened late statuses.
+52,not_duplicate,claude-llm,Different states (FL vs MD) and different stories: reversed autopay late fee vs damaged vehicle and balance changes.
+53,duplicate,claude-llm,"Same state GA, near-identical narrative of 3-day refinance, misaddressed payoff check, stopped payment and title withheld for accrued interest."
+54,duplicate,claude-llm,"Same state NY, same unrecognized NMAC account; B cites prior CFPB files and NMAC saying it could not locate the account, which A responds to."
+55,not_duplicate,claude-llm,"Different states (IN vs MI) and different reporting disputes ($18,000 90-day lates vs inconsistent repossession/settlement coding)."
+56,not_duplicate,claude-llm,"Different states (GA vs TX) and different balances ($0 vs $12,000) in a shared 1099-C theme."
+57,not_duplicate,claude-llm,Different states (OH vs CA) and unrelated issues: warranty refund after refinance vs dealer pricing fraud.
+58,not_duplicate,claude-llm,Different states (CA vs FL); generic credit-repair FCRA template with no shared personal details.
+59,duplicate,claude-llm,"Same day, same MD $26,000 deficiency, same account; filed by the joint borrower. Same account + same problem -> agent merges (consistency with pair 124)."
+60,not_duplicate,claude-llm,"Both FL but different deals: $78,000 loan with surrendered vehicle vs $25,000 loan with $20,000 down and a $1,200 add-on."
+61,not_duplicate,claude-llm,Different states (PA vs VA); identical generic 'formal follow-up' deletion-demand template with no personal details.
+62,not_duplicate,claude-llm,"Different states (TX vs FL) and different issues: overpaid subprime loan vs request to settle for a $17,000 offer."
+63,not_duplicate,claude-llm,Different states (GA vs TX) and different issues: duplicate tradeline vs unanswered repossession deficiency dispute.
+64,not_duplicate,claude-llm,Different states (IN vs TX); similar dealer unwind theme but no matching specifics.
+65,duplicate,claude-llm,"Same state CA, near-verbatim all-caps text about voluntary repossession, car non-operative for 12 months and $120 insurance."
+66,not_duplicate,claude-llm,"Different states (PA vs MA) and different details ($10,000 120+ days past due with inconsistent bureaus vs 2023 total loss with gap)."
+67,unsure,claude-llm,"Same state CA, 3 days apart, but it is the same generic credit-repair FCRA template with no personal details to compare."
+68,duplicate,claude-llm,"Same state FL, same Ford repossession with wife's medical supplies withheld and full payoff demanded; B says it follows a CFPB complaint."
+69,not_duplicate,claude-llm,Different states (MI vs CT) and unrelated issues: credit denial vs lease-end key fob charge.
+70,duplicate,claude-llm,"Same state GA, near-identical USAA extension and blocked-payment story with the same $2,900/$3,700 amounts; B adds an 'UPDATE'."
+71,duplicate,claude-llm,"Same state NC, near-verbatim text about an unnotified 30-day late payment reported despite on-time statements."
+72,duplicate,claude-llm,"Same day, same state KY, identical list of missing items (cash, watch, $2,500 tennis bracelet) totaling $4,100."
+73,not_duplicate,claude-llm,Different states (TX vs PA) and different lien-release stories (old SunTrust loan vs recently paid Truist loan).
+74,not_duplicate,claude-llm,Different states (KS vs KY) and different sequences (lien release after an insurance payoff vs payoff before a total loss).
+75,duplicate,claude-llm,"Same state IA, same Heights Finance transmission defect and FTC Holder Rule dispute; B explicitly follows up on the prior CFPB response."
+76,unsure,claude-llm,"Same state CA, 12 days apart, but it is the same generic credit-repair FCRA template with no personal details."
+77,not_duplicate,claude-llm,Different states (CA vs NY); generic credit-repair FCRA template.
+78,not_duplicate,claude-llm,Different states (UT vs IL) and different interest complaints ($520/month payments vs a 61-month term at 24.68%).
+79,not_duplicate,claude-llm,Different states (IL vs GA); identical generic 'aggressive follow-up' repossession template.
+80,not_duplicate,claude-llm,Different states (LA vs IN) and different fraud stories (unsigned paperwork vs title jump and trade-in).
+81,not_duplicate,claude-llm,Different states (CA vs MI); credit-repair template vs a specific late payment after a GAP payoff.
+82,not_duplicate,claude-llm,Different states (LA vs MO) and different lien issues (refinance electronic title vs acquired lender successor documentation).
+83,not_duplicate,claude-llm,Different states (CT vs KY) and different issues (repossession after a tire blowout vs GAP deductions).
+84,not_duplicate,claude-llm,Different states (OH vs VA) and different issues (garnishment vs late reporting after a settlement).
+85,unsure,claude-llm,"Same state NJ and the same 21-day billing-statement TILA argument, with B possibly following up on a dispute response, but the text is template-like and shares no personal specifics."
+86,not_duplicate,claude-llm,Different states (CA vs NY); generic credit-repair FCRA template.
+87,not_duplicate,claude-llm,"Different states (TX vs CA) and different dealer stories (house fire with a $7,000 markup vs forced extras)."
+88,not_duplicate,claude-llm,Different states (PA vs CA) and different issues (overcharged on payoff vs warranty and interest rate changes).
+89,not_duplicate,claude-llm,Different states (CA vs NY); generic credit-repair FCRA template.
+90,not_duplicate,claude-llm,Different states (FL vs MD); similar defect and recall theme but different situations (paying $660/month vs co-signer returning the vehicle).
+91,not_duplicate,claude-llm,"Different states (NY vs NC) and different issues ($2,400 reinstatement after repossession vs restructuring and lemon problems)."
+92,unsure,claude-llm,"Same state CA, 26 days apart, but it is the same generic credit-repair FCRA template with no personal details."
+93,unsure,claude-llm,"Same state CA, 45 days apart, but it is the same generic credit-repair FCRA template with no personal details."
+94,not_duplicate,claude-llm,Different states (MD vs VA) and different issues (repossession damage vs a vehicle failing within a week of purchase).
+95,unsure,claude-llm,"Same state CA and near-identical text about an unanswered dispute, but it is a generic credit-repair template with no personal details."
+96,not_duplicate,claude-llm,"Different states (SC vs MS) and different issues (total-loss refund reconciliation vs a $10,000 repossession deficiency)."
+97,not_duplicate,claude-llm,Different states (FL vs PA); shared amortization theme but different stories (prepayments misapplied vs balance mismatch).
+98,not_duplicate,claude-llm,Different states (CA vs TX); credit-repair template vs a specific retail installment contract and repossession dispute.
+99,not_duplicate,claude-llm,Different states (CA vs FL); generic credit-repair FCRA template.
+100,not_duplicate,claude-llm,Different states (CA vs AZ) and different issues (charged after an early lease payoff vs calls to workplace).
+101,duplicate,claude-llm,"Same day, same state FL; near-identical Ford repossession complaint about wife's medical supplies left in car."
+102,not_duplicate,claude-llm,Different states CA vs FL; generic FCRA verification template with no shared personal details.
+103,not_duplicate,claude-llm,Different states CA vs NC; different balances ($2300/$4800 vs $540) and different loss events (accident vs theft).
+104,duplicate,claude-llm,"Same state FL, 8 days apart; both follow up the same prior CFPB complaint about an identity-theft Toyota account still reported without proof."
+105,not_duplicate,claude-llm,Different states ID vs WI; separate lien-release delay situations with different details.
+106,not_duplicate,claude-llm,Same state GA but different payoffs ($18000 debit card vs $16000 cashier's check) and different lien problems.
+107,unsure,claude-llm,"Same state TX, both Santander total-loss/GAP charge-off disputes, but balances differ ($17000 vs $1500/$26000/$1200) and no other matching specifics."
+108,not_duplicate,claude-llm,Different states FL vs AL; login/registration error vs inability to make principal payments.
+109,not_duplicate,claude-llm,Different states NC vs FL; hurricane-destroyed vehicle charge-off vs returned final payment charge-off.
+110,not_duplicate,claude-llm,Different states FL vs MI; different credit-reporting inconsistencies (voluntary surrender vs settlement status).
+111,unsure,claude-llm,"Same state CA, 1 day apart, both credit-repair representative FCRA letters citing a second notice, but no personal specifics to compare."
+112,duplicate,claude-llm,"Same day, same state TX; same $26000 lawsuit, wrong-address service, DWOP dismissal and securitization demand, addressed to Ally Bank vs Ally Financial."
+113,not_duplicate,claude-llm,Different states OH vs SC; Ohio joint dealer-fraud complaint vs SC forged-signature dealer complaint.
+114,not_duplicate,claude-llm,Different states FL vs MA; autopay setup failure vs extra payments misapplied.
+115,not_duplicate,claude-llm,Different states AR vs PA; identical short FCRA deletion template with no personal details.
+116,not_duplicate,claude-llm,Different states NJ vs NY; generic credit-repair representative templates.
+117,not_duplicate,claude-llm,"Different states CA vs CO; different amounts ($800 payment, $1500 past due vs $33000 balance misapplication)."
+118,not_duplicate,claude-llm,Different states MD vs GA; different credit-reporting disputes with no shared specifics.
+119,not_duplicate,claude-llm,Different states FL vs MS; aftermarket GAP/service contract billing dispute vs dealer condition misrepresentation credit dispute.
+120,not_duplicate,claude-llm,Different states CA vs FL; $340 unapplied payment/$220 late fees vs $240 past-due balance.
+121,not_duplicate,claude-llm,Different states TX vs NJ; missing insurance payoff transfer vs partial GAP payment with $1700 due.
+122,not_duplicate,claude-llm,Different states NC vs TX; charge-off verification template vs identity-theft dispute.
+123,not_duplicate,claude-llm,Different states FL vs CA; generic credit-repair representative templates.
+124,duplicate,claude-llm,"Same day, same state MA, same Global Lending loan; both describe the dealer swapping borrower/co-signer roles between two sisters (filed from each sister's side)."
+125,not_duplicate,claude-llm,Different states CA vs NJ; lien from acquired predecessor vs lien release not mailed.
+126,not_duplicate,claude-llm,Different states AR vs AZ; $310 autopay refund vs $2900 warranty refund not posted.
+127,not_duplicate,claude-llm,Different states PA vs OH; verbatim generic 'demand deletion' follow-up template with no personal details.
+128,unsure,claude-llm,"Same state CA, 1 day apart, same self-authorized FCRA template (Toyota Financial Services vs Toyota Motor Credit) with no personal details."
+129,not_duplicate,claude-llm,Different states CT vs CA; cease-and-desist lien release vs rejected ELT with $2400 damages.
+130,not_duplicate,claude-llm,Different states CA vs TX; multiple late payments dispute vs single goodwill late-payment request.
+131,duplicate,claude-llm,"Same day, same state FL; near-identical text about wrongful Ford repossession with wife's medical supplies inside."
+132,not_duplicate,claude-llm,Different states MI vs UT; different lien/title situations (Colorado title lost after lease buyout).
+133,unsure,claude-llm,"Same state CA, 29 days apart, generic Mercedes FCRA verification templates (self vs representative) with no personal details."
+134,not_duplicate,claude-llm,Different states FL vs AR; $9500 deficiency after voluntary return vs $42000 Vroom purchase misrepresentation.
+135,unsure,claude-llm,"Same state NY, 18 days apart, initial and follow-up credit-repair templates against Ford, but no personal details to confirm same consumer."
+136,not_duplicate,claude-llm,Different states CA vs FL; engine-defect deficiency dispute vs hardship modification denial.
+137,not_duplicate,claude-llm,Different states NJ vs GA; $5900 charged-off auto loan vs account tied to a rental/apartment lease.
+138,duplicate,claude-llm,"Same day, same state SC; identical identity-theft block request listing the same $7400, $16000 and $36000 loans."
+139,duplicate,claude-llm,"Same day, same state GA; same repossession retrieval saga with LoanMax, repoalabama.com and VIN hold message."
+140,unsure,claude-llm,"Same state CA, 31 days apart, identical generic Toyota follow-up dispute template with no personal details."
+141,not_duplicate,claude-llm,Different states SC vs TX; wrongful repossession with $1000 payment vs refinance payoff checks not applied.
+142,not_duplicate,claude-llm,Different states IA vs MT; $250 extension fee late reporting vs $75 extension fee and $380 payment refund.
+143,not_duplicate,claude-llm,Different states VA vs NC; $10000 payoff/1099-C dispute vs electronic lien release not received by state.
+144,not_duplicate,claude-llm,Different states FL vs CA; dealer fraud add-ons vs 17.38% APR documentation request.
+145,not_duplicate,claude-llm,Different states TX vs OH; lease turn-in $1800 debit payment vs repeated failed payment attempts.
+146,not_duplicate,claude-llm,Different states AL vs IN; $2500 service contract vs 22.99% APR repossession and GAP refund.
+147,not_duplicate,claude-llm,Different states GA vs IL; $2800 IRS 1099-C harm vs post-repossession late payment reporting.
+148,duplicate,claude-llm,"Same state VT, 20 days apart; near-identical Hyundai lease return story with $400 disposition fee and closed dealer; B adds bureau disputes."
+149,duplicate,claude-llm,"Same state GA, 9 days apart, same small lender; identical 'aggressive follow-up' repossession dispute text."
+150,not_duplicate,claude-llm,Different states TX vs TN; $17000 fraudulent dealer loan removed from reports vs undelivered online-dealer vehicle.
+151,not_duplicate,claude-llm,Different states (NC vs LA) and different stories: refinancing/payment deferral vs repossession and payoff fees.
+152,not_duplicate,claude-llm,"Different states (MD vs GA) and different repossession circumstances ($3,900 demand vs payment not reflected)."
+153,not_duplicate,claude-llm,Different states (GA vs ND): charged-off inoperable car surrender vs joint borrower whose ex keeps the car.
+154,unsure,claude-llm,"Same state CA, near-identical credit-repair 'authorized representative' FCRA template, no personal details to compare."
+155,not_duplicate,claude-llm,"Different states (NY vs MA) and different amounts ($2,500 behind vs $1,400 reinstatement); similar medical-hardship theme only."
+156,not_duplicate,claude-llm,"Different states (NY vs OH): wrong charge/forged signature vs unknown $30,000 loan on credit report."
+157,not_duplicate,claude-llm,"Different states (OH vs CA) and different facts ($750 plan/$500 payment vs $6,200 court payment and $430 plan)."
+158,duplicate,claude-llm,"Same state NV, same Honda hardship-extension story verbatim; B adds follow-up citing the prior closed complaint."
+159,not_duplicate,claude-llm,Different states (NJ vs PA); generic UCC 9-611 right-to-redeem template letter.
+160,not_duplicate,claude-llm,Different states (PA vs NC); identical generic UCC 9-611 repossession template with no personal details.
+161,unsure,claude-llm,"Same state CA, one day apart, same credit-repair FCRA template but wording differs; no personal specifics to compare."
+162,not_duplicate,claude-llm,Both CA but different problems: refusal to change due date vs billing continuing after the loan was paid off.
+163,not_duplicate,claude-llm,"Different states (FL vs WA) and different facts ($8,000 payoff then car sold vs stolen and recovered car auctioned)."
+164,not_duplicate,claude-llm,"Different states (MD vs CA); generic charge-off reporting disputes, B cites a $17,000 vs $15,000 balance not present in A."
+165,not_duplicate,claude-llm,Different states (TX vs MO); separate breach-of-peace repossession complaints.
+166,duplicate,claude-llm,"Same state IL, one day apart, near-identical text about Toyota lien release not reflected with the Illinois SOS."
+167,not_duplicate,claude-llm,"Different states (CA vs FL) and different facts (lease notice sent to old address vs $21,000 deficiency and backdated letter)."
+168,not_duplicate,claude-llm,"Different states (NC vs CA): overpayment refund after selling car vs $3,800 down payment and transmission failure."
+169,not_duplicate,claude-llm,Different states (NY vs FL): ignored hardship fax and $850 payment vs app glitch payment before repossession.
+170,not_duplicate,claude-llm,"Same state FL but different problems: $500 post-maturity GAP charge vs $2,300 insurance check not applied."
+171,not_duplicate,claude-llm,Different states (TX vs FL): dealer falsified rent on the application vs TILA/securitization validation letter.
+172,duplicate,claude-llm,"Same state AL, same day, identical text about CCM Finance repossession reporting (B names the company)."
+173,unsure,claude-llm,"Same state CA, two days apart, same credit-repair FCRA template; no personal details to compare."
+174,duplicate,claude-llm,"Same state NY, same $2,200 refund of four payments on an unwound Ally contract; B is the follow-up after Ally's response."
+175,not_duplicate,claude-llm,Different states (MD vs IN): emissions-deleted vehicle repossession vs rescinded sale still being billed.
+176,duplicate,claude-llm,"Same state NY, same day, near-identical text ($3,000 vs $1,500+$750 down payment) adding evidence to the same case."
+177,duplicate,claude-llm,"Same state GA, identical 'aggressive follow-up' on the same repossession dispute, 7 days apart."
+178,not_duplicate,claude-llm,Different states (FL vs OK): $300 permanent payment request vs voluntary repossession not processed.
+179,not_duplicate,claude-llm,Different states (IL vs MS): $640 hold-denied repossession vs voluntary repossession and identity theft.
+180,not_duplicate,claude-llm,Different states (CA vs FL); generic FCRA verification template.
+181,not_duplicate,claude-llm,"Different states (WI vs PA) and different amounts ($500 payment vs $200 payment and $1,500 demand)."
+182,unsure,claude-llm,"Same state CA, same Ally FCRA 1681s-2(b) template (self-filed vs authorized rep), no personal details to compare."
+183,not_duplicate,claude-llm,"Both GA, but B's dealership visit is in 2026, after A was filed in Nov 2025, so a separate inquiry event; generic text."
+184,not_duplicate,claude-llm,Different states (MO vs PA); different sovereign-style and FCRA validation letters.
+185,unsure,claude-llm,"Same state NY, 6 days apart, both Ford FCRA dispute letters but different templates and no personal details."
+186,not_duplicate,claude-llm,Different states (ID vs CA); separate TD title-release delays.
+187,not_duplicate,claude-llm,"Different states (TX vs GA); B explicitly says it is not a duplicate and raises an $8,000 settlement issue."
+188,not_duplicate,claude-llm,Different states (MS vs NV); similar dealer-defect dispute themes but no matching specifics.
+189,not_duplicate,claude-llm,Different states (NY vs TN); generic credit-repair FCRA template.
+190,not_duplicate,claude-llm,Different states (MD vs GA): old repo still reported as open vs promised deletion and an unanswered inquiry request.
+191,duplicate,claude-llm,"Same state OH, near-identical ECOA complaint quoting the same Global Lending 'company policy' email about disability."
+192,not_duplicate,claude-llm,Different states (IN vs TX): rescinded sale still billed vs dealer demanding the car back after the loan is active.
+193,not_duplicate,claude-llm,Different states (CA vs FL); generic credit-repair FCRA template.
+194,not_duplicate,claude-llm,Different states (NJ vs NY): sovereign-citizen 'lawful tender' payoff vs leased-car repossession and Lemon Law claim.
+195,not_duplicate,claude-llm,Different states (IL vs GA): GLBA/notice failures vs gated-property breach of peace.
+196,duplicate,claude-llm,"Same state FL, B repeats A verbatim and adds 'To follow up' with the trace ID for the same uncredited payment."
+197,not_duplicate,claude-llm,Different states (CA vs IL); B lists four fraudulent loans with amounts that A does not mention.
